@@ -15,7 +15,10 @@ let package = Package(
         ),
         .testTarget(
             name: "SwiftBridgeCoreTests",
-            dependencies: ["SwiftBridgeCore"]
+            dependencies: ["SwiftBridgeCore"],
+            resources: [
+                .copy("Fixtures")
+            ]
         ),
     ],
     swiftLanguageModes: [.v6]
